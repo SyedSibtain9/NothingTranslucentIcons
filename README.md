@@ -5,6 +5,11 @@
     <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_APK-00C853?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
     <IMG SRC="https://img.shields.io/github/v/release/SyedSibtain9/NothingTranslucentIcons?style=for-the-badge&label=VERSION&color=2979FF" />
   </a>
+    <br />
+  <a href="https://t.me/+6i2bP-T01KViNThl">
+    <img src="https://img.shields.io/badge/JOIN_TELEGRAM_COMMUNITY-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Join Telegram Community" />
+  </a>
+  
  </p>
 <p align="center">
 <img width="150" alt="Light 1"  src="https://github.com/user-attachments/assets/5adc61bb-b343-4295-b050-eb6c4234b68c" />
