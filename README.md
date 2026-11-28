@@ -66,18 +66,9 @@ Built as pure native Android vector drawables with hardware-accelerated alpha bl
 
 🚀 Getting Started:
 --------------------
-1. To Install APK
-2. Head over to the Releases page or Click "Download Latest Apk" on the very top.
-3. Download the latest NothingTranslucentIcons.apk
-4. Open the downloaded file on your Nothing Phone and tap Install.
-
-It is Recommended to :
-*  Clear data and cache of the old app
-*  Uninstall old app
-*  Install new app
-
-(As it is an unfinished early build)
-
+1. To Install the app
+2. Click on "GET IT ON GOOGLEPLAY" button on repo's homepage it redirects to the Google Play Store
+3. Or directly Download the latest NothingTranslucentIcons from Google Play Store
 
 🎨 How to Apply in Nothing Launcher:
 -------------------------------------
