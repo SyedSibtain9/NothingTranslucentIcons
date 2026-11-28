@@ -23,6 +23,12 @@
 <img width="150"  alt="Dark 2" src="https://github.com/user-attachments/assets/de825fb2-6403-4d3c-9862-0b5bd2f08300" />
 </p>
 
+> **📢 Distribution Update & Official News**
+> Direct APK downloads are no longer hosted on GitHub as **Nothing Translucent Icons** transitions to **Google Play** (coming soon). This repository remains active for documentation, icon requests, and issue tracking.
+>
+> 👉 **Follow official updates & launch news:** [syedsibtains.vercel.app/updates](https://syedsibtains.vercel.app/updates)
+
+
 # 🤯Massive 10,500+ App Coverage (23,600+ Total Mappings)
 * Full Database Integration: Added 10,379 official monochrome brand vector glyphs, taking the pack from 153 to 10,532 unique icons and 23,622 verified ComponentInfo mappings.
 * Near 100% Everyday App Coverage: Themed almost all global and Indian banking apps, UPI/wallets, food delivery, shopping, games, OTT streaming, and utility apps out of the box.
