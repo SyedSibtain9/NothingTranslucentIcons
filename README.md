@@ -11,6 +11,9 @@
   
  </p>
 <p align="center">
+<img width="150" alt="Screenshot_20261112-214700" src="https://github.com/user-attachments/assets/96710b58-4a08-4d97-b51f-492f5f6bf665" />
+<img width="150" alt="Screenshot_20261108-200536" src="https://github.com/user-attachments/assets/da361826-2d87-4d46-8f4b-147497b6370e" />
+<p align="center">
 <img width="150" alt="Light 1"  src="https://github.com/user-attachments/assets/5adc61bb-b343-4295-b050-eb6c4234b68c" />
 <img width="150" alt="Light 2"  src="https://github.com/user-attachments/assets/1d227539-477e-40bd-9734-b630ecb32b48" />
 </p>
