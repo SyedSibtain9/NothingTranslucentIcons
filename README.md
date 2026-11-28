@@ -1,7 +1,7 @@
 <h1 align="center">Nothing Translucent Icons 🪟✨</h1>
 
 <p align="center">
-  <a href="https://syedsibtains.vercel.app/projects/nothing-translucent-icons">
+  <a href="https://syedsibtains.vercel.app/updates">
     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="58" />
   </a>
     <br />
