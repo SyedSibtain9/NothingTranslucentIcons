@@ -26,7 +26,7 @@
 > **📢 Distribution Update & Official News**
 > Direct APK downloads are no longer hosted on GitHub as **Nothing Translucent Icons** transitions to **Google Play** (coming soon). This repository remains active for documentation, icon requests, and issue tracking.
 >
-> 👉 **Follow official updates & launch news:** [syedsibtains.vercel.app/updates](https://syedsibtains.vercel.app/updates)
+> 👉 **Follow official updates & launch news:** [syedsibtain.in/updates](https://syedsibtain.in/updates)
 
 
 # 🤯Massive 10,500+ App Coverage (23,600+ Total Mappings)
